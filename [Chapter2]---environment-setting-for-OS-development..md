@@ -5,7 +5,7 @@ In this chapter, We will set up the tools necessary for OS development.
 First of all, this document developed the operating system in the following environment.
 ```
 
-## environment
+0. ## environment
 
 * OS : ubuntu 16.04
 * Kernel : 4.10.0-42-generic
