@@ -74,3 +74,15 @@ $ ./qt-opensource-linux-x64-5.7.0.run
 ```
 $ sudo apt-get install qemu
 ```
+
+***
+## 5. Install Sublimetext3
+```
+* to install
+$ sudo add-apt-repository ppa:webupd8team/sublime-text-3
+$ sudo apt-get update
+$ sudo apt-get install sublime-text-installer
+
+* to execute
+$ subl
+```
